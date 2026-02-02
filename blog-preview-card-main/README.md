@@ -27,13 +27,13 @@ Os usuários devem conseguir:
 
 ### Captura de tela
 
-![![alt text](image.png)](./screenshot.jpg)
+![alt text](../screenshot.jpg)
 
 
 ### Links
 
-- URL da solução: (https://github.com/Davilla07/blog-preview-card-main.git)
-- URL do site ao vivo: [Adicione a URL do seu site ao vivo](https://seuusername.github.io/blog-preview-card)
+- URL da solução: [https://github.com/Davilla07/blog-preview-card](https://github.com/Davilla07/blog-preview-card)
+- URL do site ao vivo: [https://davilla07.github.io/blog-preview-card](https://davilla07.github.io/blog-preview-card)
 
 ## Meu processo
 
