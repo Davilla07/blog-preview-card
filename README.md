@@ -27,8 +27,7 @@ Os usuários devem conseguir:
 
 ### Captura de tela
 
-![alt text](../screenshot.jpg)
-
+![alt text](screenshot.jpg)
 
 ### Links
 
