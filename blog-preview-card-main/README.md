@@ -32,7 +32,7 @@ Os usuários devem conseguir:
 
 ### Links
 
-- URL da solução: [Adicione a URL do seu repositório GitHub](https://github.com/seuusername/blog-preview-card)
+- URL da solução: (https://github.com/Davilla07/blog-preview-card-main.git)
 - URL do site ao vivo: [Adicione a URL do seu site ao vivo](https://seuusername.github.io/blog-preview-card)
 
 ## Meu processo
