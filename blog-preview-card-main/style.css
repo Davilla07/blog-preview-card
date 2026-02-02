@@ -1,0 +1,139 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+:root {
+  font-family: "Figtree", sans-serif;
+  --color-background: hsl(47, 88%, 63%);
+  --color-card: hsl(0, 0%, 100%);
+  --color-tag-background: hsl(47, 88%, 63%);
+  --color-tag-text: hsl(0, 0%, 7%);
+  --color-title: hsl(0, 0%, 7%);
+  --color-description: hsl(0, 0%, 42%);
+  --color-author-name: hsl(0, 0%, 7%);
+  --font-size-paragraph: 16px;
+  --font-weight-thin: 500;
+  --font-weight-thick: 800;
+  --border-radius: 15px;
+  --border: 1px solid black;
+  --border-shadow: 0px 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  background-color: var(--color-background);
+}
+
+.card {
+  background-color: var(--color-card);
+  max-width: 380px;
+  width: 90%;
+  border: var(--border);
+  border-radius: var(--border-radius);
+  box-shadow: var(--border-shadow);
+  padding: 20px;
+}
+
+.illustration {
+  border-radius: var(--border-radius);  
+  width: 100%;
+  height: auto;
+  margin-bottom: 20px;
+}
+
+.tag {
+  background-color: var(--color-tag-background);
+  color: var(--color-tag-text);
+  font-weight: var(--font-weight-thick);
+  font-size: var(--font-size-paragraph);
+  display: inline-block;
+  border-radius: 5px; 
+  padding: 5px 15px;
+  margin-bottom: 15px;
+}
+
+.publication-date{
+    color: var(--color-title);
+    font-weight: 600;
+    margin-bottom: 15px;
+    font-size: 13px;
+}
+
+.title {
+    color: var(--color-title);
+    font-weight: var(--font-weight-thick);
+    margin-bottom: 12px;
+}
+
+.description {
+    color: var(--color-description);
+    font-weight: var(--font-weight-thin);
+    margin-bottom: 20px;
+    line-height: 24px;
+}
+
+.author {
+    display: flex;
+    align-items: center;
+    margin-top: 16px;
+}
+
+.avatar {
+    width: 35px;
+    height: 35px;
+    border-radius: 50%;
+}
+
+.author-name {
+    color: var(--color-title);
+    font-size: var(--font-size-paragraph);
+    font-weight: var(--font-weight-thick);
+    margin-left: 12px;
+}
+
+.card:hover {
+  box-shadow: 10px 10px 0px rgba(0, 0, 0, 0.85);
+  transform: translateY(-2px);
+  cursor: pointer;
+}
+
+.card:focus {
+  outline: 3px solid var(--color-background);
+  outline-offset: 4px;
+}
+
+.tag:hover {
+  background-color: hsl(47, 88%, 55%);
+  cursor: pointer;
+}
+
+.tag:focus {
+  outline: 2px solid var(--color-tag-text);
+  outline-offset: 2px;
+}
+
+.title:hover {
+  color: var(--color-background);
+  cursor: pointer;
+}
+
+.title:focus {
+  outline: 2px solid var(--color-background);
+  outline-offset: 2px;
+}
+
+.author-name:hover {
+  color: var(--color-background);
+  cursor: pointer;
+}
+
+.author-name:focus {
+  outline: 2px solid var(--color-background);
+  outline-offset: 2px;
+  border-radius: 3px;
+}
